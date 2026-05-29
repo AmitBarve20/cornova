@@ -170,6 +170,9 @@ body { -ms-overflow-style: none; scrollbar-width: none; }
   backdrop-filter: blur(12px);
   transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .nav-btn:hover {

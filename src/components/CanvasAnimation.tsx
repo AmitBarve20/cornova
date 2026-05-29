@@ -92,10 +92,15 @@ export default function CanvasAnimation({ scrollProgressRef, onReady }: Props) {
           const nw = img.naturalWidth
           const nh = img.naturalHeight
           if (nw && nh) {
-            // Force 100vw width, maintain aspect ratio, center vertically
-            const dw = cssW
-            const dh = (cssW / nw) * nh
-            const dx = 0
+            // Cover mode: fill the viewport by whichever axis needs the larger scale,
+            // then center the other axis. On portrait mobile this prevents the image
+            // from becoming a thin letterboxed strip (landscape frames on tall screens).
+            const scaleW = cssW / nw
+            const scaleH = cssH / nh
+            const scale  = Math.max(scaleW, scaleH)
+            const dw = nw * scale
+            const dh = nh * scale
+            const dx = (cssW - dw) / 2
             const dy = (cssH - dh) / 2
 
             ctx.drawImage(img, dx, dy, dw, dh)

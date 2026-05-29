@@ -185,9 +185,20 @@ export default function ParticleCanvas() {
     const onMouseLeave = () => { mouse.x = -9999; mouse.y = -9999 }
     const onWheel      = (e: WheelEvent) => { scrollVel += e.deltaY * SCROLL_MULT }
 
+    // Touch: map first touch point to mouse position for particle interaction
+    const onTouchMove = (e: TouchEvent) => {
+      const t = e.touches[0]
+      const rect = canvas.getBoundingClientRect()
+      mouse.x = t.clientX - rect.left
+      mouse.y = t.clientY - rect.top
+    }
+    const onTouchEnd = () => { mouse.x = -9999; mouse.y = -9999 }
+
     window.addEventListener('mousemove',  onMouseMove,  { passive: true })
     window.addEventListener('mouseleave', onMouseLeave, { passive: true })
     window.addEventListener('wheel',      onWheel,      { passive: true })
+    window.addEventListener('touchmove',  onTouchMove,  { passive: true })
+    window.addEventListener('touchend',   onTouchEnd,   { passive: true })
 
     // ── Particle pool ────────────────────────────────────────────────
     // Distribute: 11 bg / 13 mid / 8 fg = 32 total
@@ -264,6 +275,8 @@ export default function ParticleCanvas() {
       window.removeEventListener('mousemove',  onMouseMove)
       window.removeEventListener('mouseleave', onMouseLeave)
       window.removeEventListener('wheel',      onWheel)
+      window.removeEventListener('touchmove',  onTouchMove)
+      window.removeEventListener('touchend',   onTouchEnd)
     }
   }, [])
 

@@ -43,10 +43,10 @@ export default function BelowFold() {
       className="relative bg-[#020408] text-white overflow-hidden"
     >
       {/* ── Stats ─────────────────────────────────────────── */}
-      <section className="relative px-8 lg:px-20 py-32 border-t border-white/5">
+      <section className="relative px-5 sm:px-8 lg:px-20 py-16 sm:py-24 lg:py-32 border-t border-white/5">
         {/* Decorative glow */}
         <div
-          className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] pointer-events-none"
+          className="absolute top-0 left-1/2 -translate-x-1/2 w-[300px] sm:w-[600px] h-[200px] sm:h-[300px] pointer-events-none"
           style={{
             background: 'radial-gradient(ellipse at center, rgba(158,240,26,0.04) 0%, transparent 70%)',
           }}
@@ -54,12 +54,12 @@ export default function BelowFold() {
 
         <div
           data-reveal
-          className="reveal-up mb-16 max-w-lg"
+          className="reveal-up mb-10 sm:mb-16 max-w-lg"
         >
           <span className="text-[0.7rem] tracking-[0.25em] uppercase text-corn-300 font-semibold">
             By The Numbers
           </span>
-          <h2 className="mt-3 text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
+          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
             Impact That<br />Speaks Clearly
           </h2>
         </div>
@@ -69,38 +69,38 @@ export default function BelowFold() {
             <div
               key={s.label}
               data-reveal
-              className="reveal-up bg-[#020408] p-10 group hover:bg-[#050C10] transition-colors duration-500"
+              className="reveal-up bg-[#020408] p-5 sm:p-8 lg:p-10 group hover:bg-[#050C10] transition-colors duration-500"
             >
               <div
-                className="text-5xl lg:text-6xl font-extrabold tracking-tight mb-3 transition-colors duration-300"
+                className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-2 sm:mb-3 transition-colors duration-300"
                 style={{ color: 'var(--c-accent)' }}
               >
                 {s.value}
               </div>
-              <div className="text-white text-base font-semibold mb-1.5">{s.label}</div>
-              <div className="text-white/35 text-sm leading-snug">{s.sub}</div>
+              <div className="text-white text-sm sm:text-base font-semibold mb-1 sm:mb-1.5">{s.label}</div>
+              <div className="text-white/35 text-xs sm:text-sm leading-snug">{s.sub}</div>
             </div>
           ))}
         </div>
       </section>
 
       {/* ── Process ───────────────────────────────────────── */}
-      <section className="px-8 lg:px-20 py-28 border-t border-white/5">
-        <div className="flex flex-col lg:flex-row gap-20 lg:gap-32">
+      <section className="px-5 sm:px-8 lg:px-20 py-14 sm:py-20 lg:py-28 border-t border-white/5">
+        <div className="flex flex-col lg:flex-row gap-12 sm:gap-16 lg:gap-32">
           <div data-reveal className="reveal-up lg:w-2/5 flex-shrink-0">
             <span className="text-[0.7rem] tracking-[0.25em] uppercase text-corn-300 font-semibold">
               How It Works
             </span>
-            <h2 className="mt-3 text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
+            <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
               From Field<br />To Future
             </h2>
-            <p className="mt-6 text-white/45 text-base leading-relaxed max-w-sm">
+            <p className="mt-4 sm:mt-6 text-white/45 text-sm sm:text-base leading-relaxed max-w-sm">
               Every step of our process is engineered for maximum environmental responsibility
               and material performance.
             </p>
           </div>
 
-          <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-8">
+          <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
             {PROCESS.map((p, i) => (
               <div
                 key={p.step}
@@ -116,10 +116,10 @@ export default function BelowFold() {
                     {p.step}
                   </span>
                   <div>
-                    <div className="text-white font-semibold text-base mb-2 group-hover:text-corn-300 transition-colors duration-300">
+                    <div className="text-white font-semibold text-sm sm:text-base mb-1.5 sm:mb-2 group-hover:text-corn-300 transition-colors duration-300">
                       {p.title}
                     </div>
-                    <p className="text-white/40 text-sm leading-relaxed">{p.desc}</p>
+                    <p className="text-white/40 text-xs sm:text-sm leading-relaxed">{p.desc}</p>
                   </div>
                 </div>
               </div>
@@ -129,7 +129,7 @@ export default function BelowFold() {
       </section>
 
       {/* ── CTA Section ───────────────────────────────────── */}
-      <section className="relative px-8 lg:px-20 py-32 border-t border-white/5 text-center overflow-hidden">
+      <section className="relative px-5 sm:px-8 lg:px-20 py-16 sm:py-24 lg:py-32 border-t border-white/5 text-center overflow-hidden">
         <div
           className="absolute inset-0 pointer-events-none"
           style={{
@@ -140,21 +140,21 @@ export default function BelowFold() {
           <span className="text-[0.7rem] tracking-[0.25em] uppercase text-corn-300 font-semibold">
             Ready To Transition
           </span>
-          <h2 className="mt-4 text-5xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] mb-8">
+          <h2 className="mt-4 text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] mb-6 sm:mb-8">
             The Future Is<br />Corn-Powered
           </h2>
-          <p className="text-white/40 text-base leading-relaxed max-w-lg mx-auto mb-12">
+          <p className="text-white/40 text-sm sm:text-base leading-relaxed max-w-lg mx-auto mb-8 sm:mb-12">
             Join hundreds of brands switching to renewable, biodegradable packaging
             without compromising on performance.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <button className="cta-btn text-base px-10 py-4">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center">
+            <button className="cta-btn text-sm sm:text-base px-8 sm:px-10 py-3.5 sm:py-4 w-full sm:w-auto justify-center">
               Start Your Transition
-              <svg width="15" height="15" viewBox="0 0 14 14" fill="none" className="ml-1">
+              <svg width="15" height="15" viewBox="0 0 14 14" fill="none" className="ml-1 flex-shrink-0">
                 <path d="M1 7H13M7 1L13 7L7 13" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </button>
-            <button className="nav-btn text-sm px-8 py-3">
+            <button className="nav-btn text-sm px-8 py-3 w-full sm:w-auto">
               Request a Sample
             </button>
           </div>
@@ -162,11 +162,11 @@ export default function BelowFold() {
       </section>
 
       {/* ── Footer ────────────────────────────────────────── */}
-      <footer className="border-t border-white/5 px-8 lg:px-20 py-10">
-        <div className="flex flex-col sm:flex-row justify-between items-center gap-6">
+      <footer className="border-t border-white/5 px-5 sm:px-8 lg:px-20 py-8 sm:py-10">
+        <div className="flex flex-col sm:flex-row justify-between items-center gap-5 sm:gap-6">
           <div className="flex items-center gap-3">
             <div
-              className="w-6 h-6 rounded-full flex items-center justify-center"
+              className="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0"
               style={{ background: 'var(--c-accent)' }}
             >
               <svg width="12" height="12" viewBox="0 0 14 14" fill="none">
@@ -179,7 +179,7 @@ export default function BelowFold() {
             </span>
           </div>
 
-          <div className="flex gap-8">
+          <div className="flex flex-wrap justify-center gap-4 sm:gap-8">
             {['Privacy', 'Terms', 'Contact', 'Careers'].map((link) => (
               <button key={link} className="text-white/30 text-sm hover:text-white/70 transition-colors duration-300">
                 {link}

@@ -56,8 +56,8 @@ export default function ScrollProgressBar({ scrollProgressRef, chapterIndex }: P
         />
       </div>
 
-      {/* Right-side chapter dots */}
-      <div className="fixed right-7 top-1/2 -translate-y-1/2 z-40 flex flex-col gap-3 pointer-events-none">
+      {/* Right-side chapter dots — hidden on small screens */}
+      <div className="hidden sm:flex fixed right-7 top-1/2 -translate-y-1/2 z-40 flex-col gap-3 pointer-events-none">
         {CHAPTERS.map((ch, i) => (
           <div
             key={ch.id}

@@ -82,14 +82,14 @@ export default function ChapterContent({ chapterIndex, isReady }: Props) {
       className={[
         'absolute z-10 pointer-events-none',
         isLast
-          ? 'inset-0 flex flex-col items-center justify-end pb-16 px-10 lg:px-20'
-          : 'bottom-16 left-10 lg:left-16 max-w-[640px]',
+          ? 'inset-0 flex flex-col items-center justify-end pb-24 sm:pb-16 px-5 sm:px-10 lg:px-20'
+          : 'bottom-24 sm:bottom-16 left-4 sm:left-10 lg:left-16 right-4 sm:right-auto max-w-[640px]',
       ].join(' ')}
     >
       <div
         ref={wrapperRef}
         className={[
-          isLast ? 'text-center flex flex-col items-center gap-5 max-w-[580px]' : 'flex flex-col gap-4',
+          isLast ? 'text-center flex flex-col items-center gap-4 sm:gap-5 max-w-[580px] w-full' : 'flex flex-col gap-3 sm:gap-4',
         ].join(' ')}
       >
         {/* Chapter label */}
@@ -130,7 +130,7 @@ export default function ChapterContent({ chapterIndex, isReady }: Props) {
         <p
           data-animate
           className={[
-            'text-[1.02rem] leading-[1.74] font-light max-w-[500px]',
+            'text-[0.88rem] sm:text-[1.02rem] leading-[1.7] sm:leading-[1.74] font-light max-w-[500px]',
             isDark ? 'text-white-600' : 'text-white/50',
           ].join(' ')}
           style={{ opacity: 0 }}

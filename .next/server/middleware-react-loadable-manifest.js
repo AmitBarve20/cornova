@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"components\\\\HeroExperience.tsx -> @studio-freight/lenis\":{\"id\":\"components\\\\HeroExperience.tsx -> @studio-freight/lenis\",\"files\":[\"static/chunks/_app-pages-browser_node_modules_studio-freight_lenis_dist_lenis_mjs.js\"]}}"
